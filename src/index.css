@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Bebas+Neue&family=Montserrat:wght@400;700;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-cinematic: "Bebas Neue", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand-neon: #00FF66;
+  --color-brand-purple: #7B1FA2;
+  --color-brand-blue: #00E5FF;
+  --color-brand-gold: #D4AF37;
+  --color-brand-dark: #0A0A0C;
+  --color-brand-dark-offset: #121217;
+  --color-brand-zinc: #1A1A22;
+}
+
+/* Custom scrollbar and aesthetics support */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00FF66;
+}
+
+/* Base resets */
+body {
+  background-color: #080808;
+  color: #ffffff;
+}
+
+/* Pure custom animations */
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.45; }
+}
+
+.custom-pulse-glow {
+  animation: pulseGlow 4s infinite ease-in-out;
+}

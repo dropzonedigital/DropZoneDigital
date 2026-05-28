@@ -1,0 +1,6 @@
+{
+  "name": "DropZoneDigital Labs",
+  "description": "A high-fidelity digital products marketplace featuring secure multi-currency transaction simulators, automated digital email delivery, comprehensive storefront analytics, and customer reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
